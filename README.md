@@ -2,13 +2,13 @@
 
 **Windows 桌面日历 · 任务栏时钟 · 6 个桌面组件 · 6 套主题 · AI 小秘书**
 
-单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.3.0**。
+单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.6.0**，同步日期卡与界面细节，Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
 
 [项目主页](https://tobaba.github.io/ucalendar-site/?from=lite) · [下载](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe) · [反馈](https://github.com/tobaba/ucalendar-lite/issues)
 
 <p align="center">
   <a href="https://github.com/tobaba/ucalendar-lite/releases/latest">
-    <img src="assets/readme/v330/hero-lite.png" width="100%" alt="UCalendar Lite v3.3.0：6 个桌面组件、6 套主题、AI 秘书免费可用">
+    <img src="assets/readme/v360/hero-lite.png" width="100%" alt="UCalendar Lite v3.6.0：6 个桌面组件、6 套主题、AI 秘书免费可用">
   </a>
 </p>
 
@@ -79,7 +79,7 @@
 
 ## 下载
 
-**[下载 UCalendar Lite v3.3.0](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（9.5 MB）
+**[下载 UCalendar Lite v3.6.0](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（9.7 MB）
 
 1. 下载 `UCalendar-Lite.exe`，双击运行，**无需安装**
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
