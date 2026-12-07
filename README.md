@@ -2,13 +2,13 @@
 
 **Windows 桌面日历 · 任务栏时钟 · 6 个桌面组件 · 6 套主题 · AI 小秘书**
 
-单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.6.0**，同步日期卡与界面细节，Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
+单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.8.0**，便签开始支持 http(s) 远程图片，Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
 
 [项目主页](https://tobaba.github.io/ucalendar-site/?from=lite) · [下载](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe) · [反馈](https://github.com/tobaba/ucalendar-lite/issues)
 
 <p align="center">
   <a href="https://github.com/tobaba/ucalendar-lite/releases/latest">
-    <img src="assets/readme/v360/hero-lite.png" width="100%" alt="UCalendar Lite v3.6.0：6 个桌面组件、6 套主题、AI 秘书免费可用">
+    <img src="assets/readme/v380/hero-lite.png" width="100%" alt="UCalendar Lite v3.8.0：6 个桌面组件、6 套主题、AI 秘书免费可用">
   </a>
 </p>
 
@@ -18,13 +18,14 @@
 - **6 个桌面组件**：今日安排、桌面月历、天气、番茄钟、倒计时、便签，拖到顺手的位置
 - **能真正干活的 AI 小秘书**：读写日程与待办，支持技能、记忆与检查点，不只是聊天
 - **黄历 / 吉日**：1900–2100 离线宜忌、时辰吉凶、吉日筛选，不联网也能查
+- **便签远程图片**：Markdown 便签支持 http(s) 图片，加载失败显示占位
 - **单文件、不登录、无广告**：数据保存在本机，删掉 exe 即卸载
 - **Pro 边界**：项目管理、便签管理页属于 Pro；Lite 保留桌面便签与快速记录
 
 ## 6 个桌面组件
 
 <p align="center">
-  <img src="assets/readme/v300/widgets-lite.png" width="100%" alt="UCalendar Lite 6 个桌面组件：桌面月历、今日安排、天气、番茄钟、倒计时、便签">
+  <img src="assets/readme/v380/widgets-lite.png" width="100%" alt="UCalendar Lite 6 个桌面组件：桌面月历、今日安排、天气、番茄钟、倒计时、便签">
 </p>
 
 - **桌面月历**：农历、节气、节假日调休、跨天日程条、项目条与日程圆点
@@ -49,7 +50,7 @@
 ## AI 小秘书
 
 <p align="center">
-  <img src="assets/readme/v300/ai-lite.png" width="100%" alt="UCalendar Lite AI 小秘书：7 个预设助手、技能与记忆">
+  <img src="assets/readme/v380/ai-lite.png" width="100%" alt="UCalendar Lite AI 小秘书：7 个预设助手、技能与记忆">
 </p>
 
 - **一句话建日程**：说「明天下午三点开会 在会议室 A」，确认后直接写进日历
@@ -64,10 +65,10 @@
 深色（默认）/ 浅色 / 护眼 / 暖阳 / 粉蓝 / 黛蓝，面板、设置、组件、弹窗统一换肤；支持切换字体与字号。
 
 <p align="center">
-  <img src="assets/readme/v300/themes-lite.png" width="100%" alt="UCalendar Lite 6 套主题：深色、浅色、护眼、暖阳、粉蓝、黛蓝">
+  <img src="assets/readme/v380/themes-lite.png" width="100%" alt="UCalendar Lite 6 套主题：深色、浅色、护眼、暖阳、粉蓝、黛蓝">
 </p>
 
-想要项目管理、便签管理、微信机器人、每日打卡、系统监控、课程表、剪贴板历史、世界时钟、秒表、时间进度、项目进度、股票、音乐播放、工作区预设、日迹、时间册导出、今日节奏和 28 套主题？[在项目主页查看 Lite 与 Pro 的差异](https://tobaba.github.io/ucalendar-site/?from=lite#editions)。Lite 会长期维护现有免费功能。
+想要项目管理、便签管理、微信机器人、隐私速览 / 网页助手、每日打卡、系统监控、课程表、剪贴板历史、世界时钟、秒表、时间进度、项目进度、股票、音乐播放、工作区预设、日迹、时间册导出、今日节奏和 28 套主题？[在项目主页查看 Lite 与 Pro 的差异](https://tobaba.github.io/ucalendar-site/?from=lite#editions)。Lite 会长期维护现有免费功能。
 
 ## 数据与设置
 
@@ -79,7 +80,7 @@
 
 ## 下载
 
-**[下载 UCalendar Lite v3.6.0](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（9.7 MB）
+**[下载 UCalendar Lite v3.8.0](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（9.9 MB）
 
 1. 下载 `UCalendar-Lite.exe`，双击运行，**无需安装**
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -109,7 +110,7 @@ Lite 应用内不显示支持入口；如果它帮到了你，可以在本页扫
 
 **支持哪些系统？** Windows 10 / 11 为官方支持。
 
-**Lite 和 Pro 有什么区别？** Lite 保留日程、待办、月历、今日安排、黄历 / 吉日、便签、6 个桌面组件、6 套主题与 AI；项目管理、便签管理、微信机器人、日迹、时间册导出、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、10 个 Pro 组件、工作区预设和 22 套高级主题属于 Pro。可在「设置 → 关于」或[项目主页](https://tobaba.github.io/ucalendar-site/?from=lite#editions)查看。
+**Lite 和 Pro 有什么区别？** Lite 保留日程、待办、月历、今日安排、黄历 / 吉日、便签（含远程图片）、6 个桌面组件、6 套主题与 AI；项目管理、便签管理、微信机器人、隐私速览、日迹、时间册导出、今日节奏、每日打卡、系统监控、课程表、剪贴板历史、10 个 Pro 组件、工作区预设和 22 套高级主题属于 Pro。可在「设置 → 关于」或[项目主页](https://tobaba.github.io/ucalendar-site/?from=lite#editions)查看。
 
 ---
 
