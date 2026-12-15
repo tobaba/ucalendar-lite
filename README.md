@@ -2,13 +2,13 @@
 
 **Windows 桌面日历 · 任务栏时钟 · 6 个桌面组件 · 6 套主题 · AI 小秘书**
 
-单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.10.0**，新增速达启动台与 ZIP 备份，便签继续支持 http(s) 远程图片，Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
+单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.11.0**，AI 秘书整合为「今日参谋 / 日程待办 / 报告官」，右上角可随时切换服务商与模型；Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
 
 [项目主页](https://tobaba.github.io/ucalendar-site/?from=lite) · [下载](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe) · [反馈](https://github.com/tobaba/ucalendar-lite/issues)
 
 <p align="center">
   <a href="https://github.com/tobaba/ucalendar-lite/releases/latest">
-    <img src="assets/readme/v310/hero-lite.png" width="100%" alt="UCalendar Lite v3.10.0：日期卡、黄历、日程待办与月历">
+    <img src="assets/readme/v311/hero-lite.png" width="100%" alt="UCalendar Lite v3.11.0：日期卡、黄历、日程待办与月历">
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 ## 6 个桌面组件
 
 <p align="center">
-  <img src="assets/readme/v380/widgets-lite.png" width="100%" alt="UCalendar Lite 6 个桌面组件：桌面月历、今日安排、天气、番茄钟、倒计时、便签">
+  <img src="assets/readme/v311/widgets-lite.png" width="100%" alt="UCalendar Lite 6 个桌面组件：桌面月历、今日安排、天气、番茄钟、倒计时、便签">
 </p>
 
 - **桌面月历**：农历、节气、节假日调休、跨天日程条与日程圆点
@@ -43,7 +43,7 @@
 ## 速达，应用网页文件一起找
 
 <p align="center">
-  <img src="assets/readme/v310/suda-lite.png" width="100%" alt="UCalendar Lite 速达启动台：应用、网页、文件统一搜索，按分区展示">
+  <img src="assets/readme/v311/suda-lite.png" width="100%" alt="UCalendar Lite 速达启动台：应用、网页、文件统一搜索，按分区展示">
 </p>
 
 - 扫描桌面与开始菜单，或把文件、快捷方式、网址直接拖进窗口；重复项跳过
@@ -54,7 +54,7 @@
 ## 我的主页与重要日
 
 <p align="center">
-  <img src="assets/readme/v310/home-lite.png" width="100%" alt="UCalendar Lite 我的主页：今日时间线、天气、便签、重要日、速达与本周日历">
+  <img src="assets/readme/v311/home-lite.png" width="100%" alt="UCalendar Lite 我的主页：今日时间线、天气、便签、重要日、速达与本周日历">
 </p>
 
 - 日期头 + 快速添加 + 卡片墙：今日时间线、天气、便签、重要日、速达、本周日历，可拖拽排序与恢复默认
@@ -65,7 +65,7 @@
 ## 备份与恢复，换机不丢数据
 
 <p align="center">
-  <img src="assets/readme/v310/backup-lite.png" width="100%" alt="UCalendar Lite 设置中的备份与恢复：立即备份、从备份恢复">
+  <img src="assets/readme/v311/backup-lite.png" width="100%" alt="UCalendar Lite 设置中的备份与恢复：立即备份、从备份恢复">
 </p>
 
 - 设置 → 常规 →「备份与恢复」一键打包数据库、设置、组件布局、便签、附件、贴图与剪贴板图片
@@ -85,14 +85,15 @@
 ## AI 小秘书
 
 <p align="center">
-  <img src="assets/readme/v380/ai-lite.png" width="100%" alt="UCalendar Lite AI 小秘书：7 个预设助手、技能与记忆">
+  <img src="assets/readme/v311/ai-lite.png" width="100%" alt="UCalendar Lite AI 小秘书：今日参谋 / 日程待办 / 报告官与自定义智能体">
 </p>
 
 - **一句话建日程**：说「明天下午三点开会 在会议室 A」，确认后直接写进日历
-- **7 个预设助手**：今日参谋、日程秘书、待办管家、研究员、周报官、月报官、年报官
+- **3 个可见助手**：今日参谋、日程待办、报告官；原日程秘书、待办管家与日迹分析师能力已并入，研究员保留为隐藏的只读角色
 - **自定义智能体**：一句话描述需求，AI 生成提示词、图标、名称和简介，保存后直接出现在列表
 - **技能与记忆**：支持 `skills/` 技能、跨会话记忆、AI 检查点与只读研究员
 - **多服务商**：DeepSeek、任意 OpenAI 兼容接口、Claude 均可；API Key 自己填，只存本机
+- **模型与供应商**：秘书右上角随时切换服务商与模型，弹层可直达模型设置或添加供应商
 - **安全边界**：写日程、删数据、执行命令都要弹窗确认；文件操作限定在工作目录
 
 ## 6 套主题
@@ -100,7 +101,7 @@
 深色（默认）/ 浅色 / 护眼 / 暖阳 / 粉蓝 / 黛蓝，面板、设置、组件、弹窗统一换肤；支持切换字体与字号。
 
 <p align="center">
-  <img src="assets/readme/v380/themes-lite.png" width="100%" alt="UCalendar Lite 6 套主题：深色、浅色、护眼、暖阳、粉蓝、黛蓝">
+  <img src="assets/readme/v311/themes-lite.png" width="100%" alt="UCalendar Lite 6 套主题：深色、浅色、护眼、暖阳、粉蓝、黛蓝">
 </p>
 
 想要项目管理、课程表、微信机器人、内置浏览器 / 网页助手、每日打卡、系统监控、剪贴板历史、截图贴图、世界时钟、秒表、时间进度、项目进度、股票、音乐播放、工作区预设、日迹、时间册导出、今日节奏和 28 套主题？[在项目主页查看 Lite 与 Pro 的差异](https://tobaba.github.io/ucalendar-site/?from=lite#editions)。Lite 会长期维护现有免费功能。
@@ -115,7 +116,7 @@
 
 ## 下载
 
-**[下载 UCalendar Lite v3.10.0](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（10.4 MB）
+**[下载 UCalendar Lite v3.11.0](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（10.5 MB）
 
 1. 下载 `UCalendar-Lite.exe`，双击运行，**无需安装**
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -133,7 +134,7 @@ Lite 应用内不显示支持入口；如果它帮到了你，可以在本页扫
   <img src="assets/readme/support-qr.png?v=0e6929b0" width="220" alt="UCalendar 作者微信二维码">
 </p>
 
-扫码加好友 → 发红包 → 收到支持码填上即可。Pro 版 20 元起，一次支持，长期可用。
+扫码加好友 → 发红包 → 收到支持码填上即可。Pro 版 50 元起，一次支持，永久解锁。
 
 ## 常见问题
 
