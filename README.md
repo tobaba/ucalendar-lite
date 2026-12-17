@@ -2,13 +2,13 @@
 
 **Windows 桌面日历 · 任务栏时钟 · 6 个桌面组件 · 6 套主题 · AI 小秘书**
 
-单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.11.0**，AI 秘书整合为「今日参谋 / 日程待办 / 报告官」，右上角可随时切换服务商与模型；Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
+单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.11.1**，日程 / 待办编辑窗新增 4 类 12 个常用提醒模板，日期、时长与时间校验更好用；主面板默认不置顶、点其他程序自动收起。AI 秘书仍整合为「今日参谋 / 日程待办 / 报告官」，右上角随时切换服务商与模型；Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
 
 [项目主页](https://tobaba.github.io/ucalendar-site/?from=lite) · [下载](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe) · [反馈](https://github.com/tobaba/ucalendar-lite/issues)
 
 <p align="center">
   <a href="https://github.com/tobaba/ucalendar-lite/releases/latest">
-    <img src="assets/readme/v311/hero-lite.png" width="100%" alt="UCalendar Lite v3.11.0：日期卡、黄历、日程待办与月历">
+    <img src="assets/readme/v311/hero-lite.png" width="100%" alt="UCalendar Lite v3.11.1：日期卡、黄历、日程待办与月历">
   </a>
 </p>
 
@@ -21,6 +21,9 @@
 - **我的主页 + 重要日**：日期头、快速添加与卡片墙；节假日 / 生日 / 纪念日 / 倒数日 / 节日 / 节气
 - **黄历 / 吉日**：1900–2100 离线宜忌、时辰吉凶、吉日筛选，不联网也能查
 - **备份与恢复**：设置里一键打包数据库、设置、便签、附件与剪贴板图片为 ZIP；恢复失败自动回滚
+- **常用提醒模板**：财务缴费 / 居家维护 / 健康管理 / 证件车辆 4 类 12 个周期模板，主页快速添加与待办编辑窗都能套用；待办子任务可上移 / 下移
+- **编辑窗更顺手**：紧凑日期、开始行末「全天」、时长快捷高亮与口语时间输入；结束时间早于或等于开始时提示「时间无效」并禁止保存
+- **更轻、默认不置顶**：编辑窗与管理页按路由懒加载、隐藏后可复用；主面板点图钉置顶，未置顶时点击其他程序自动收起
 - **便签远程图片**：Markdown 便签支持 http(s) 图片，加载失败显示占位
 - **单文件、不登录、无广告**：数据保存在本机，删掉 exe 即卸载
 - **Pro 边界**：项目管理、课程表、系统监控、内置浏览器等属于 Pro；Lite 保留日程、待办、便签管理、主页、重要日、速达、备份与 AI 秘书
@@ -57,7 +60,7 @@
   <img src="assets/readme/v311/home-lite.png" width="100%" alt="UCalendar Lite 我的主页：今日时间线、天气、便签、重要日、速达与本周日历">
 </p>
 
-- 日期头 + 快速添加 + 卡片墙：今日时间线、天气、便签、重要日、速达、本周日历，可拖拽排序与恢复默认
+- 日期头 + 快速添加 + 卡片墙：今日时间线、天气、便签、重要日、速达、本周日历，可拖拽排序与恢复默认；待办快速添加右侧「常用提醒」可直接打开 4 类 12 个周期模板
 - 左栏内嵌日历、待办、便签、重要日、速达、AI 秘书、回收站与设置，不用另开窗
 - 重要日六分区：节假日（含调休）、生日、纪念日、倒数日、节日、节气；支持提醒、纪念里程碑与桌面倒计时卡
 - 农历生日可勾选闰月；当年没有该闰月时按同名普通月回退并标注
@@ -116,7 +119,7 @@
 
 ## 下载
 
-**[下载 UCalendar Lite v3.11.0](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（10.5 MB）
+**[下载 UCalendar Lite v3.11.1](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（10.5 MB）
 
 1. 下载 `UCalendar-Lite.exe`，双击运行，**无需安装**
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
