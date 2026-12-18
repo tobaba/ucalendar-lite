@@ -1,10 +1,20 @@
-# UCalendar Lite
+<h1 align="center">UCalendar Lite</h1>
 
-**Windows 桌面日历 · 任务栏时钟 · 6 个桌面组件 · 6 套主题 · AI 小秘书**
+<p align="center"><b>Windows 桌面日历 · 任务栏时钟 · 6 个桌面组件 · 6 套主题 · AI 小秘书</b></p>
 
-单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。当前版本 **v3.11.1**，日程 / 待办编辑窗新增 4 类 12 个常用提醒模板，日期、时长与时间校验更好用；主面板默认不置顶、点其他程序自动收起。AI 秘书仍整合为「今日参谋 / 日程待办 / 报告官」，右上角随时切换服务商与模型；Lite 仍保留 6 个组件、6 套主题和 AI 秘书。
+<p align="center">单文件绿色版，双击即用。日历、日程、待办、天气、番茄钟、便签住在桌面上；默认深色主题，点任务栏时钟，今天的一切就在眼前。</p>
 
-[项目主页](https://tobaba.github.io/ucalendar-site/?from=lite) · [下载](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe) · [反馈](https://github.com/tobaba/ucalendar-lite/issues)
+<p align="center"><b>当前版本 v3.11.1 稳定正式版</b>：重点优化打开速度、窗口复用与内存回收；日程 / 待办编辑窗新增 4 类 12 个常用提醒模板，日期、时长与时间校验更好用；主面板默认不置顶、点其他程序自动收起。</p>
+
+<p align="center">
+  <a href="https://tobaba.github.io/ucalendar-site/?from=lite">官网</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe">下载</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/tobaba/ucalendar-lite/releases">更新记录</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/tobaba/ucalendar-lite/issues">问题反馈</a>
+</p>
 
 <p align="center">
   <a href="https://github.com/tobaba/ucalendar-lite/releases/latest">
@@ -14,18 +24,15 @@
 
 ## 一眼看懂
 
-- **任务栏时钟即入口**：左键呼出面板，右键是快捷菜单（组件开关 / 解除穿透 / 开机启动 / 退出）
+- **任务栏时钟即入口**：左键呼出面板，右键快捷菜单（组件开关 / 解除穿透 / 开机启动 / 退出）；常驻托盘，全局热键 `Ctrl+Alt+C`
 - **6 个桌面组件**：今日安排、桌面月历、天气、番茄钟、倒计时、便签，拖到顺手的位置
 - **能真正干活的 AI 小秘书**：读写日程与待办，支持技能、记忆与检查点，不只是聊天
-- **速达启动台**：应用、网页、文件统一搜索启动，支持分类、分区、扫描导入、拖入与全局热键
 - **我的主页 + 重要日**：日期头、快速添加与卡片墙；节假日 / 生日 / 纪念日 / 倒数日 / 节日 / 节气
 - **黄历 / 吉日**：1900–2100 离线宜忌、时辰吉凶、吉日筛选，不联网也能查
-- **备份与恢复**：设置里一键打包数据库、设置、便签、附件与剪贴板图片为 ZIP；恢复失败自动回滚
-- **常用提醒模板**：财务缴费 / 居家维护 / 健康管理 / 证件车辆 4 类 12 个周期模板，主页快速添加与待办编辑窗都能套用；待办子任务可上移 / 下移
-- **编辑窗更顺手**：紧凑日期、开始行末「全天」、时长快捷高亮与口语时间输入；结束时间早于或等于开始时提示「时间无效」并禁止保存
-- **更轻、默认不置顶**：编辑窗与管理页按路由懒加载、隐藏后可复用；主面板点图钉置顶，未置顶时点击其他程序自动收起
-- **便签远程图片**：Markdown 便签支持 http(s) 图片，加载失败显示占位
-- **单文件、不登录、无广告**：数据保存在本机，删掉 exe 即卸载
+- **速达启动台**：应用、网页、文件统一搜索启动，支持分类、分区、扫描导入、拖入与全局热键
+- **编辑窗更顺手**：4 类 12 个常用提醒模板、紧凑日期、行末「全天」、时长高亮与口语时间；结束时间早于或等于开始时提示「时间无效」并禁止保存
+- **更轻更稳、默认不置顶**：编辑窗与管理页按路由懒加载、隐藏后可复用，隐藏或最小化后回收 WebView2 内存；主面板点图钉置顶，未置顶时点击其他程序自动收起
+- **单文件、不登录、无广告**：数据保存在本机，删掉 exe 即卸载；Markdown 便签支持 http(s) 远程图片
 - **Pro 边界**：项目管理、课程表、系统监控、内置浏览器等属于 Pro；Lite 保留日程、待办、便签管理、主页、重要日、速达、备份与 AI 秘书
 
 ## 6 个桌面组件
@@ -43,7 +50,7 @@
 
 全部组件支持拖动、缩放、透明度、锁定位置、鼠标穿透；首次启用会自动排成对齐的列，避开桌面图标。收起后汇总到胶囊栏，点击或悬停展开。
 
-## 速达，应用网页文件一起找
+## 速达：应用、网页、文件一起找
 
 <p align="center">
   <img src="assets/readme/v311/suda-lite.png" width="100%" alt="UCalendar Lite 速达启动台：应用、网页、文件统一搜索，按分区展示">
@@ -65,17 +72,7 @@
 - 重要日六分区：节假日（含调休）、生日、纪念日、倒数日、节日、节气；支持提醒、纪念里程碑与桌面倒计时卡
 - 农历生日可勾选闰月；当年没有该闰月时按同名普通月回退并标注
 
-## 备份与恢复，换机不丢数据
-
-<p align="center">
-  <img src="assets/readme/v311/backup-lite.png" width="100%" alt="UCalendar Lite 设置中的备份与恢复：立即备份、从备份恢复">
-</p>
-
-- 设置 → 常规 →「备份与恢复」一键打包数据库、设置、组件布局、便签、附件、贴图与剪贴板图片
-- 恢复先解压到暂存目录，失败自动回滚，成功后应用重启；恢复会替换当前数据，建议先做一次备份
-- 也可以直接复制 `%LOCALAPPDATA%\UCalendar` 或便携目录迁移
-
-## 日历与提醒
+## 日历、黄历与提醒
 
 - 月历 + **农历 / 节气 / 节假日调休 / 黄历宜忌**
 - **独立黄历 / 吉日窗**：1900–2100 宜忌与释义离线可查；24 格信息、13 时辰（含晚子时）、精确节气交节时刻与月相；日忌日不给吉时，吉日查询可直接加日程
@@ -107,11 +104,13 @@
   <img src="assets/readme/v311/themes-lite.png" width="100%" alt="UCalendar Lite 6 套主题：深色、浅色、护眼、暖阳、粉蓝、黛蓝">
 </p>
 
-想要项目管理、课程表、微信机器人、内置浏览器 / 网页助手、每日打卡、系统监控、剪贴板历史、截图贴图、世界时钟、秒表、时间进度、项目进度、股票、音乐播放、工作区预设、日迹、时间册导出、今日节奏和 28 套主题？[在项目主页查看 Lite 与 Pro 的差异](https://tobaba.github.io/ucalendar-site/?from=lite#editions)。Lite 会长期维护现有免费功能。
+想要项目管理、课程表、微信机器人、内置浏览器 / 网页助手、每日打卡、系统监控、剪贴板历史、截图贴图、世界时钟、秒表、时间进度、项目进度、股票、音乐播放、工作区预设、日迹、时间册导出、今日节奏和 28 套主题？
+
+<p align="center"><b><a href="https://tobaba.github.io/ucalendar-site/?from=lite#editions">查看 UCalendar Pro 完整能力与 Lite / Pro 差异</a></b><br><sub>一次支持，永久解锁；不是订阅。Lite 会长期维护现有免费功能。</sub></p>
 
 ## 数据与设置
 
-主题、字体大小、快捷键、演示数据与数据目录都在同一页；备份与恢复也在设置 → 常规，复制数据目录即可迁移。
+主题、字体大小、快捷键、演示数据、数据目录与备份恢复都在设置里；备份一键打包为 ZIP，恢复失败自动回滚，复制数据目录即可迁移。
 
 - 数据默认在 `%LOCALAPPDATA%\UCalendar`；exe 同目录有 `data\` 时优先使用便携目录
 - 设置 → 关于：查看版本、数据目录、GitHub 反馈与 Lite / Pro 边界
@@ -119,7 +118,7 @@
 
 ## 下载
 
-**[下载 UCalendar Lite v3.11.1](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（10.5 MB）
+**[下载 UCalendar Lite v3.11.1 正式版](https://github.com/tobaba/ucalendar-lite/releases/latest/download/UCalendar-Lite.exe)**（10.5 MB）
 
 1. 下载 `UCalendar-Lite.exe`，双击运行，**无需安装**
 2. 左键点任务栏时钟呼出面板；右键时钟是快捷菜单
@@ -134,10 +133,10 @@
 Lite 应用内不显示支持入口；如果它帮到了你，可以在本页扫码支持，完全自愿。
 
 <p align="center">
-  <img src="assets/readme/support-qr.png?v=0e6929b0" width="220" alt="UCalendar 作者微信二维码">
+  <img src="assets/readme/support-qr.png?v=0e6929b0" width="180" alt="UCalendar 作者微信二维码">
 </p>
 
-扫码加好友 → 发红包 → 收到支持码填上即可。Pro 版 50 元起，一次支持，永久解锁。
+<p align="center"><sub>一次支持，永久解锁；不是订阅。<br>扫码加好友 → 发红包 → 收到支持码填上即可。</sub></p>
 
 ## 常见问题
 
